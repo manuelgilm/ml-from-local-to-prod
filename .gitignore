@@ -41,6 +41,7 @@ env/
 # MLflow
 mlruns/
 .mlflow/
+*mlflow/
 
 # Local directories
 .local/
