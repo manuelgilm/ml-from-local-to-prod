@@ -35,7 +35,9 @@ env/
 # Jupyter
 .ipynb_checkpoints/
 *.ipynb
-
+*.jupyter/
+*.cache/
+*.config/
 # MLflow
 mlruns/
 .mlflow/
